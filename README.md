@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi all, I'm Otter626 🌌
 
-<!--
-**Otter626/Otter626** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer · Exploring SQL
 
-Here are some ideas to get you started:
+> Hey! I'm a backend developer who enjoys running. Native Catalan, conversational Czech. 💻 ⚡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a mobile developer. Learning, building, repeating. Based in Chicago, IL.
+
+**What are you interested in?**
+Mostly developer tooling and CLI design.
+
+**Which languages do you speak?**
+Native Spanish, learning Greek.
+
+**What do you work with?**
+`Java & Kotlin` · `SQL & PostgreSQL` · `Python` · `Haskell` · `R`.
